@@ -10,3 +10,8 @@ NPM : 2313020134
 
 ## Deskripsi Repository
 Repository ini berisi latihan penggunaan Git seperti membuat repository, melakukan commit, dan mengunggah project ke GitHub.
+
+## Tools yang digunakan 
+- Git 
+- GitHub 
+- Visual Studio Code
